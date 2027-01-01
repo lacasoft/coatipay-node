@@ -82,8 +82,11 @@ O con Docker:
 docker run -d --name coatipay-node \
   -p 4000:4000 -v coatipay_node_data:/data \
   --env-file .env \
-  ghcr.io/lacasoft/node:latest
+  ghcr.io/lacasoft/node:0.3.0
 ```
+
+Para actualizar, cambia `0.3.0` por la [última versión publicada](https://github.com/users/lacasoft/packages/container/package/node) y vuelve a
+crear el contenedor: los datos siguen en el volumen.
 
 ### 3. Comprueba
 
