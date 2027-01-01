@@ -1,0 +1,14 @@
+version: 2
+# Mantiene al día las acciones fijadas por commit en los workflows. cooldown: una
+# versión recién publicada espera una semana, el plazo en el que suelen
+# detectarse los paquetes comprometidos.
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    groups:
+      acciones:
+        patterns: ["*"]
